@@ -2,7 +2,7 @@ I'm a staff machine learning engineer at [Ramp](https://ramp.com). I train model
 
 <a href="https://www.dwght.com/transaction-transformer/"><img src="https://www.dwght.com/assets/share/transaction-transformer.png" width="49%" alt="Does this $1,400 charge look odd? How we used a Transformer to catch card fraud at Ramp, and why we rolled back our first launch."></a>
 <a href="https://www.dwght.com/running/"><img src="https://www.dwght.com/assets/share/running.png" width="49%" alt="Running. Seven years of miles, and whether I really slow down in the heat."></a>
-<a href="https://www.dwght.com/orbit-lab/"><img src="https://www.dwght.com/assets/share/orbit-lab.png" width="49%" alt="Tracking a satellite through a burn. I hid ten readings while it changed orbits. Watch how long it takes the tracker to catch up."></a>
+<a href="https://www.dwght.com/orbit-lab/"><img src="https://www.dwght.com/assets/share/orbit-lab.jpg" width="49%" alt="Tracking a satellite through a burn. I hid ten readings while it changed orbits. Watch how long it takes the tracker to catch up."></a>
 <a href="https://www.dwght.com/milky-way-streak/"><img src="https://www.dwght.com/assets/share/milky-way-streak.jpg" width="49%" alt="What flew through my photo? A thin line crosses my picture of the Milky Way. The stars helped me work out what it was."></a>
 
 More of my work at Ramp:
